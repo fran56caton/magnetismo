@@ -1,0 +1,6 @@
+{
+  "name": "Simulador AR: Campo Magnético y Motor",
+  "description": "Simulación interactiva 3D con interfaz AR sobre el comportamiento de líneas de campo magnético en espiras, solenoides y motores.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
